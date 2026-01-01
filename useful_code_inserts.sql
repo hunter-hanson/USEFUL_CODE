@@ -1,0 +1,83 @@
+INSERT INTO language(name)VALUES
+("Python"),
+("Java"),
+("MySQL"),
+("MIPS");
+
+INSERT INTO tags(tag_name)VALUES
+("add"),
+("subtract"),
+("multiply"),
+("Divide");
+
+INSERT INTO snippet(title, description, code, language_id, created_at)VALUES
+("add_two_numbers", 
+"A function in python that takes in two number: num1 and num2 as parameters and adds them and returns the result", 
+"# A function that adds two numbers 
+def add(num1, num2): 
+	return num1 + num2",
+1,
+'2025-05-14'
+);
+
+INSERT INTO snippet (title, description, code, language_id, created_at, updated_at) VALUES
+('NOW()', 'A FUNCTION THAT RETURNS CURRENT DATE AND TIME', 'SELECT NOW();', 3, NOW(), NULL);
+
+INSERT INTO snippet(title, description, code, language_id, created_at, updated_at) VALUES
+('CURDATE()', 'A FUNCTION THAT RETURNS THE CURRENT DATE', 'SELECT CURDATE();', 3, NOW(), NULL),
+('DATEDIFF()', 'A FUNCTION THAT RETURNS THE NUMBER OF DAYS BETWEEN TWO DATES', 'SELECT DATEDIFF(''D1'', ''D2'')', 3, NOW(), NULL),
+('DATEFORMAT()', 'A FUNCTION THAT FORMATS A DATE VALUE FOR READABILITY', 'SELECT DATE_FORMAT(''2002-12-05'', ''%M %D %Y'');', 3, NOW(), NULL),
+('CONCAT()', 'A FUNCTION THAT JOINS TWO OR MORE STRINGS TOGETHER', 'SELECT CONCAT(''STR1'', '' STR2'');', 3, NOW(), NULL),
+('SUBSTRING()', 'A FUNCTION THAT EXTRACTS A PORTOIN OF A STRING', 'SELECT SUBSTRING(''I LOVE DEER!'', 3, 4);', NOW(), NULL),
+('UPPER()', 'A FUNCTION THAT CHANGES THE CASE OF THE TEXT TO UPPERCASE', 'SELECT UPPER(''i love deer!'');', NOW(), NULL),
+('LOWER()', 'A FUNCTION THAT CHANGES THE CASE OF THE TEXT TO LOWERCASE', 'SELECT LOWER(''I LOVE DEER'');', NOW(), NULL),
+('TRIM()', 'A FUNCTION THAT REMOVES LEADING AND TRAILING SPACES', 'SELECT TRIM(''    HI  '');', NOW(), NULL),
+('LENGTH()', 'A FUNCTION THAT RETURNS THE LENGTH OF A STRING IN BYTES', 'SELECT LENGTH(''HI, HOW ARE YOU?'');', NOW(), NULL),
+('ABS()', 'A FUNCTION THAT RETURNS THE ABSOLUTE VALUE', 'SELECT ABS(-382);', NOW(), NULL),
+('ROUND(X, D)', 'A FUNCTION THAT ROUNDS TO D DECIMAL PLACES', 'SELECT ROUND(493.325, 2);', NOW(), NULL)
+('CEIL()', 'A FUNCTION THAT ROUNDS UP TO THE NEAREST INTEGER', 'SELECT CEIL(456.2);', NOW(), NULL),
+('FLOOR()', 'A FUNCTION THAT ROUNDS DOWN TO THE NEAREST INTEGER', 'SELECT FLOOR(456.8);', NOW(), NULL),
+('RAND()', 'A FUNCTION THAT GENERATES A RANDOM FLOATING-POINT NUMBER', 'SELECT RAND();', NOW(), NULL),
+('COUNT()', 'A FUNCTION THAT COUNTS THE NUMBER OF ALL ROWS IN A TABLE', 'SELECT COUNT(*)
+FROM SNIPPET;', NOW(), NULL),
+('SUM()', 'A FUNCTION THAT ADDS EITHER VALUES IN A COLUMN OR NUMBERS', 'SELECT SUM(5 + 5);', NOW(), NULL),
+
+
+
+SELECT AVG();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
